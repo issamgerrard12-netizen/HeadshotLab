@@ -11,3 +11,6 @@ captures/
 *.aab
 *.jks
 *.keystore
+
+.kotlin/
+!releases/*.apk
